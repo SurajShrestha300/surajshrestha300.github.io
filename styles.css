@@ -408,7 +408,9 @@ a {
 .circuit-lines {
   position:absolute;
   inset:0;
-  background-image:linear-gradient(90deg,transparent 49.7%,rgba(23,44,43,.09) 50%,transparent 50.3%),linear-gradient(transparent 49.7%,rgba(23,44,43,.09) 50%,transparent 50.3%);
+  background-image:
+    linear-gradient(90deg, transparent 49.7%, rgba(23, 44, 43, .09) 50%, transparent 50.3%),
+    linear-gradient(transparent 49.7%, rgba(23, 44, 43, .09) 50%, transparent 50.3%);
   background-size:38px 38px;
   mask-image:radial-gradient(ellipse,black,transparent 72%)
 }
